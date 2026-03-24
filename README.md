@@ -1,0 +1,1 @@
+# django-djanzmin-import-export
